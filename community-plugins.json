@@ -30957,7 +30957,7 @@
     "id": "notepic-oss",
     "name": "NotePic",
     "author": "Luhui Dev",
-    "description": "Upload images referenced in the current note to Aliyun OSS, compress them first, and rewrite the links in place. - This plugin has not been manually reviewed by Obsidian staff.",
+    "description": "Manage vault images, download linked images, and upload to S3-compatible storage. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "luhui-dev/NotePic-Obsidian"
   },
   {
